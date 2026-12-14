@@ -1,0 +1,44 @@
+{
+ "saida": "reel.mp4",
+ "fontes_dir": "fontes",
+ "trilha": "audio/trilha.wav",
+ "trilha_volume": 0.2,
+ "whoosh": "audio/whoosh.wav",
+ "whoosh_volume": 0.28,
+ "pop": "audio/pop.wav",
+ "pop_volume": 0.22,
+ "palavras_por_bloco": 3,
+ "destaques": [
+  "cérebro",
+  "axolote"
+ ],
+ "destaques_som": [
+  "cérebro"
+ ],
+ "frases": [
+  {
+   "audio": "narracao/f01.wav",
+   "palavras": "narracao/f01.palavras.json",
+   "texto": "Esse bicho consegue regenerar pedaços do próprio cérebro."
+  }
+ ],
+ "cenas": [
+  {
+   "midia": "clipes/clipe01.mp4",
+   "inicio_midia": 2.0,
+   "foco_x": 0.5,
+   "legenda": "baixo",
+   "zoom": 0.08,
+   "titulo": "REGENERA O CÉREBRO",
+   "credito": "Vídeo: Autor / CC BY-SA 4.0 / Wikimedia Commons"
+  },
+  {
+   "midia": "clipes/clipe02.mp4",
+   "a_partir_de": "pedaços do",
+   "foco_x": 0.4,
+   "legenda": "alto",
+   "zoom": -0.06,
+   "filtro": "eq=brightness=0.05"
+  }
+ ]
+}
